@@ -1,4 +1,4 @@
-baseurl = "https://www.stephenmcgruer.com/"
+baseurl = "https://mcgruer.ca/"
 languageCode = "en-us"
 title = "Stephen McGruer"
 theme = "hugo-ink"
